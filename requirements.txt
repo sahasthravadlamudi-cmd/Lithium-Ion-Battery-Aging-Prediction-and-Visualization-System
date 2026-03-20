@@ -1,0 +1,10 @@
+streamlit
+plotly
+scikit-learn
+pandas
+numpy
+scipy
+shap
+requests
+anthropic
+tensorflow
